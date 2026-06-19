@@ -1,0 +1,18 @@
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Output directory (generated scan reports)
+output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
